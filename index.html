@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu đa cấp</title>
+  <style>
+    /* Header */
+    header {
+      background-color: #333;
+      padding: 10px;
+    }
+
+    /* Menu chính */
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    nav ul li {
+      position: relative;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 10px 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      background-color: #444;
+    }
+
+    /* Dropdown cấp 1 */
+    nav ul li ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #333;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      min-width: 150px;
+    }
+
+    nav ul li ul li a {
+      padding: 10px;
+      color: white;
+    }
+
+    nav ul li ul li a:hover {
+      background-color: #555;
+    }
+
+    /* Dropdown cấp 2 */
+    nav ul li ul li ul {
+      display: none;
+      position: absolute;
+      top: 0;
+      left: 100%; /* hiện bên phải menu cha */
+      background-color: #333;
+      min-width: 150px;
+    }
+
+    /* Hover để hiện menu con */
+    nav ul li:hover > ul {
+      display: block;
+    }
+
+    nav ul li ul li:hover > ul {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#">Giới thiệu </a></li>
+        <li>
+          <a href="#">Tổ chức  ▼</a>
+          <ul>
+            <li><a href="#">Ban giám hiệu</a></li>
+            <li>
+              <a href="#">Tổ - Bộ môn ▶</a>
+              <ul>
+                <li><a href="#">Toán</a></li>
+                <li><a href="#">Văn</a></li>
+                <li><a href="#">Ngoại ngữ </a></li>
+                <li><a href="#">Tin học </a></li>
+              </ul>
+            </li>
+            <li><a href="#">Văn bản trường</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+</body>
+</html>
